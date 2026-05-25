@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Grace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tarjeta">
+        <h1 class="titulo">Feliz San Valentín ❤️</h1>
+        
+        <div class="flores" onclick="abrirCarta()">
+            <span class="emoji-flores">💐</span>
+            <p style="color: white; font-size: 0.8rem; cursor: pointer; margin-top: -10px;">
+                (Haz click en las flores)
+            </p>
+        </div>
+
+        <div class="mensaje">
+            <p>Gracias por aparecer en mi vida :D </p>
+        </div>
+    </div>
+
+    <div id="miCarta" class="capa-carta">
+        <div class="papel">
+            <h2>Para Karoll Dayanna Cutire Mamani 💌</h2>
+         <p>Ha pasado mucho tiempo desde que todo terminó y sé que gran parte de eso fue por mi culpa. Te hice daño y entiendo por qué decidiste alejarte de mí.</p>
+
+         <p>Durante este año muchas veces intenté hablarte o acercarme, pero casi siempre terminábamos distantes y sé que probablemente ya esperabas eso de mí. Aun así, nunca pude dejar de pensar en ti ni en todo lo que vivimos.</p>
+
+         <p>No quiero incomodarte ni hacerte sentir mal, solo quería ser sincero contigo y decirte que todavía ocupas un lugar muy importante en mi corazón.</p>
+
+         <p>Y aunque quizá suene tonto después de tanto tiempo… me gustaría preguntarte si quisieras ser mi San Valentín este año ❤️</p>
+            <button onclick="cerrarCarta()">Cerrar</button>
+        </div>
+    </div>
+
+    <script>
+        function abrirCarta() {
+            document.getElementById("miCarta").style.display = "flex";
+        }
+        function cerrarCarta() {
+            document.getElementById("miCarta").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>

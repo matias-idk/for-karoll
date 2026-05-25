@@ -1,0 +1,95 @@
+/* 1. Fondo de la página */
+body {
+    background-color: #4a0014;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* 2. La tarjeta principal */
+.tarjeta {
+    background: linear-gradient(135deg, #800020 0%, #ff1493 100%);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    width: 350px;
+}
+
+/* 3. Estilo del Título */
+.titulo {
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 20px;
+    font-family: 'Georgia', serif;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* 4. El Mensaje inicial */
+.mensaje {
+    color: white;
+    font-style: italic;
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+
+/* 5. El Emoji de Flores y su animación */
+.emoji-flores {
+    font-size: 100px;
+    display: block;
+    animation: flotar 3s ease-in-out infinite;
+    margin: 20px 0;
+    cursor: pointer; /* Para que sepa que se puede cliquear */
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.1); }
+}
+
+/* 6. Estilo de la carta emergente */
+.capa-carta {
+    display: none; /* Empieza oculta */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.papel {
+    background: #fff0f3;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 300px;
+    text-align: center;
+    border: 4px double #ff4d6d;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    color: #800020;
+    font-family: 'serif';
+    animation: aparecer 0.5s ease-out;
+}
+
+@keyframes aparecer {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.papel button {
+    margin-top: 15px;
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
